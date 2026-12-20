@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I'm Minoo, a data scientist and machine learning engineer with expertise in natural language processing.
+
+## Lets's connect!
+[![LinkedIn](https://img.shields.io/badge/LiknedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor-white)](https://www.linkedni.com/in/minoobeyzavi)
 <!--
 **minoobeyzavi/minoobeyzavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
