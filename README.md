@@ -2,11 +2,16 @@
 
 I'm a data scientist and machine learning engineer with expertise in natural language processing.
 
-I've been working on process automation for data analytics at Wells Fargo.
-
 **Lets's connect!**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor-white)](https://www.linkedin.com/in/minoobeyzavi)
+
+<details>
+  <summary>More about me & my work</summary>
+
+  I've been working on process automation for data analytics at Wells Fargo.
+</details>
+
 <!--
 **minoobeyzavi/minoobeyzavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
