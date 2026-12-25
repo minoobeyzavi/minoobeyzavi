@@ -1,6 +1,9 @@
-### Hi, I'm Minoo
+### Hi, I'm Minoo 👋
 
 I'm a data scientist and machine learning engineer with expertise in natural language processing.
+
+* <b>Languages:</b> Python, SQL
+* <b>Focus:</b> Applied ML, NLP, data pipelines, and reproducible analysis
 
 **Lets's connect!**
 
