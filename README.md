@@ -1,6 +1,6 @@
-### Hi, I'm Minoo 👋
+### Hi there 👋
 
-I'm a data scientist and machine learning engineer with expertise in natural language processing.
+I'm a Data Scientist with expertise in machine learning and natural language processing.
 
 **Lets's connect!**
 
@@ -8,13 +8,15 @@ I'm a data scientist and machine learning engineer with expertise in natural lan
 
 <details>
   <summary>More about me & my work</summary>
-  
-  I've been working on process automation for data analytics at Wells Fargo.
+  <br>
+  I work across the full lifecycle of data science projects, from exploratory analysis and compliance-ready modeling to deploying maintainable NLP tools.
 
   - **Focus:** Applied Machine Learning, Natural Language Processing, data pipelines, and reproducible analysis
   - **Languages:** Python, SQL
   - **ML & NLP:** PyTorch, scikit-learn, Hugging Face Transformers, BERTopic
   - **Data & Tools:** Pandas, NumPy, Docker, Git
+  
+  I've been creating process automation and data analytics solutions at Wells Fargo.
   
 </details>
 
