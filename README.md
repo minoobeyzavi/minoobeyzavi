@@ -9,11 +9,12 @@ I'm a data scientist and machine learning engineer with expertise in natural lan
 <details>
   <summary>More about me & my work</summary>
   
-  <br>
   I've been working on process automation for data analytics at Wells Fargo.
 
-  * <b>Languages:</b> Python, SQL
-  * <b>Focus:</b> Applied ML, NLP, data pipelines, and reproducible analysis
+  - **Focus:** Applied Machine Learning, Natural Language Processing, data pipelines, and reproducible analysis
+  - **Languages:** Python, SQL
+  - **ML & NLP:** PyTorch, scikit-learn, Hugging Face Transformers, BERTopic
+  - **Data & Tools:** Pandas, NumPy, Docker, Git
   
 </details>
 
